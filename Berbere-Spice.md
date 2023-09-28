@@ -3,7 +3,7 @@ Berbere Spice Ethiopian food is known for its bold, spicy flavors and aromas. Be
 
 Berbere spice is a blend of ground chillies, cumin, ginger, garlic and various other spices. It's traditionally used in Ethiopia to season meats before they're cooked—usually chicken or lamb—but it can also be added to stews or soups. Hebesha food
 
-Zigni Kullet Kulet Key wot Eritrean food Ethiopia food [Meaza Food Berbere spice producer](https://meazafood.com) and sauce; alicha sauce and vegetable; awaze hot sauce, fava beans, lentil soup; dilikh berbere pasta and sauce  Berbere Spice
+Zigni Kullet Kulet Key wot Eritrean food Ethiopia food Meaza Food Berbere spice producer and sauce; alicha sauce and vegetable; awaze hot sauce, fava beans, lentil soup; dilikh berbere pasta and sauce  Berbere Spice
 
 If you're looking for something to spice up your life, look no further. The Berbere Spice is the perfect combination of tangy and spicy, and it will have you coming back for more.
 
@@ -13,4 +13,4 @@ Ethiopia food has been around since ancient times, and it's still popular today 
 
 Berbere is often used in Ethiopia to season dishes such as kulet (a thick paste made from barley flour) and doro wat (chicken stewed with onions and garlic). It can also be added to other foods like kullet or injera (spongy flatbread).
 
-Ethiopian food is known for being spicy—and berbere is one of the key ingredients that makes it so flavorful!
+Ethiopian food is known for being spicy—and berbere is one of the key ingredients that makes it so flavorful! https://medium.com/@eladal2020
